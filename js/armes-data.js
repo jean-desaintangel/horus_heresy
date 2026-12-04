@@ -4045,7 +4045,7 @@ const ARMES_MELEE = [
       {
         // Arme de l'Unité Terminator Contekar (Night Lords).
         nom: "Lame tronçonneuse",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Brèche (6+), Lacération (6+)",
         traits: "Tronçonneuse",
       },
@@ -4056,7 +4056,7 @@ const ARMES_MELEE = [
         // Figurine. Arme de l'Escouade Terreur et de l'Escouade de
         // Rapaces Nocturnes (option).
         nom: "Vouge tronçonneur",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Brèche (6+), Lacération (6+)",
         traits: "Tronçonneuse",
       },
@@ -4073,7 +4073,7 @@ const ARMES_MELEE = [
          Titaniques. --- */
       {
         nom: "Tronçonneur Reaper",
-        stats: ["1", "A", "+1", "2", "2"],
+        stats: ["I", "A", "+1", "2", "2"],
         regles: "Fauchage (2), Lacération (5+)",
         traits: "Tronçonneuse",
       },
@@ -4103,14 +4103,14 @@ const ARMES_MELEE = [
       },
       {
         nom: "Tabar charnabal",
-        stats: ["1", "A", "+1", "-", "1"],
+        stats: ["I", "A", "+1", "-", "1"],
         regles: "Brèche (6+), Atout du Duelliste (1)",
         traits: "Charnabal",
       },
       {
         // Arme de personnage (Saul Tarvitz, Emperor's Children).
         nom: "Espadon charnabal",
-        stats: ["1", "A", "+2", "-", "1"],
+        stats: ["I", "A", "+2", "-", "1"],
         regles: "Brèche (5+), Atout du Duelliste (1)",
         traits: "Charnabal",
       },
@@ -4141,7 +4141,7 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "Épée de force",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Force (D)",
         traits: "Psychique",
       },
@@ -4237,7 +4237,7 @@ const ARMES_MELEE = [
         // Figurines de Sous-type État-major, Champion, Spécialiste ou
         // Sergent ayant le Trait Salamanders.
         nom: "Épée énergétique forgée",
-        stats: ["1", "+1", "F", "3", "1"],
+        stats: ["I", "+1", "F", "3", "1"],
         regles: "Brèche (6+)",
         traits: "Énergétique",
       },
@@ -4283,13 +4283,13 @@ const ARMES_MELEE = [
       },
       {
         nom: "Poing énergétique Gravis",
-        stats: ["1", "A", "+3", "2", "3"],
+        stats: ["I", "A", "+3", "2", "3"],
         regles: "-",
         traits: "Énergétique",
       },
       {
         nom: "Paire de poings énergétiques Gravis",
-        stats: ["1", "+1", "+3", "2", "3"],
+        stats: ["I", "+1", "+3", "2", "3"],
         regles: "-",
         traits: "Énergétique",
       },
@@ -4308,7 +4308,7 @@ const ARMES_MELEE = [
       },
       {
         nom: "Pinces de Charonite",
-        stats: ["1", "A", "7", "3", "2"],
+        stats: ["I", "A", "7", "3", "2"],
         regles: "Brèche (5+)",
         traits: "Énergétique",
       },
@@ -4316,7 +4316,7 @@ const ARMES_MELEE = [
          Charonites, échanges de pinces). */
       {
         nom: "Lame de Charonite",
-        stats: ["1", "A", "5", "3", "1"],
+        stats: ["I", "A", "5", "3", "1"],
         regles: "Brèche (6+), Fauchage (2)",
         traits: "Énergétique",
       },
@@ -4328,7 +4328,7 @@ const ARMES_MELEE = [
       },
       {
         nom: "Déchiqueteur de Charonite",
-        stats: ["1", "A", "6", "4", "2"],
+        stats: ["I", "A", "6", "4", "2"],
         regles: "Lacération (4+), Vulnérante (4+)",
         traits: "Énergétique",
       },
@@ -4369,7 +4369,7 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Fafnir Rann, Imperial Fists).
         nom: "Le Bourreau et le Chasseur",
-        stats: ["1", "A", "+2", "3", "1"],
+        stats: ["I", "A", "+2", "3", "1"],
         regles: "Brèche (4+)",
         traits: "Énergétique",
       },
@@ -4383,7 +4383,7 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Camba Diaz, Imperial Fists).
         nom: "Durenda",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Brèche (5+)",
         traits: "Énergétique",
       },
@@ -4449,13 +4449,13 @@ const ARMES_MELEE = [
         // Lightning pour toute Figurine de Sous-type État-major ayant le
         // Trait Raven Guard.
         nom: "Serre de Corbeau",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Impact (MI), Vulnérante (6+), Brèche (6+)",
         traits: "Énergétique",
       },
       {
         nom: "Paire de Serres de Corbeau",
-        stats: ["1", "+2", "F", "3", "1"],
+        stats: ["I", "+2", "F", "3", "1"],
         regles: "Impact (MI), Vulnérante (6+), Brèche (6+)",
         traits: "Énergétique",
       },
@@ -4464,7 +4464,7 @@ const ARMES_MELEE = [
         // pour toute Figurine de Sous-type État-major ayant le Trait
         // White Scars, +10 Points par Figurine.
         nom: "Vouge énergétique",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Impact (PA), Brèche (5+)",
         traits: "Énergétique",
       },
@@ -4485,42 +4485,42 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Qin Xa, White Scars).
         nom: "Les Queues du Dragon",
-        stats: ["1", "A", "+1", "2", "1"],
+        stats: ["I", "A", "+1", "2", "1"],
         regles: "Touche Critique (5+), Précision (3+)",
         traits: "Énergétique",
       },
       {
         // Arme du Dreadnought Contemptor-Incaendius (Blood Angels).
         nom: "Paire de Serres de Perdition",
-        stats: ["1", "+2", "F", "2", "2"],
+        stats: ["I", "+2", "F", "2", "2"],
         regles: "En Feu (2)",
         traits: "Énergétique, Flammes",
       },
       {
         // Arme de personnage (Aster Crohne, Blood Angels).
         nom: "Hache Saiphaine",
-        stats: ["1", "+1", "+1", "3", "1"],
+        stats: ["I", "+1", "+1", "3", "1"],
         regles: "Brèche (4+)",
         traits: "Énergétique",
       },
       {
         // Arme de personnage (Dominion Zephon, Blood Angels).
         nom: "Le Spiritum Sanguis",
-        stats: ["1", "A", "+1", "2", "2"],
+        stats: ["I", "A", "+1", "2", "2"],
         regles: "Fauchage (1)",
         traits: "Énergétique",
       },
       {
         // Arme de personnage (Raldoron, Blood Angels).
         nom: "La Lame de Guerre Carmin",
-        stats: ["1", "A", "+1", "2", "2"],
+        stats: ["I", "A", "+1", "2", "2"],
         regles: "Impact (MA), Touche Critique (6+)",
         traits: "Énergétique",
       },
       {
         // Arme de l'Unité Cour des Ofanim (Blood Angels, Legacy).
         nom: "Lame du Jugement",
-        stats: ["1", "A", "+2", "3", "1"],
+        stats: ["I", "A", "+2", "3", "1"],
         regles: "Brèche (5+), Touche Critique (6+)",
         traits: "Énergétique",
       },
@@ -4530,7 +4530,7 @@ const ARMES_MELEE = [
         // État-major, Champion ou Sergent ayant le Trait Blood Angels,
         // +5 Points par Figurine.
         nom: "Lame de Perdition",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (6+), En Feu (1)",
         traits: "Énergétique, Flammes",
       },
@@ -4619,7 +4619,7 @@ const ARMES_MELEE = [
         // Emperor's Children (+15 Points). Aussi portée par l'Escouade
         // de Lames Palatines Aquilae — voir js/unites-data.js.
         nom: "Rapière Phénix",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Impact (D), Brèche (6+)",
         traits: "Énergétique",
       },
@@ -4636,7 +4636,7 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Remus Ventanus, Ultramarines).
         nom: "Phaeton",
-        stats: ["1", "+1", "F", "3", "1"],
+        stats: ["I", "+1", "F", "3", "1"],
         regles: "Brèche (6+), Atout du Duelliste (1)",
         traits: "Énergétique",
       },
@@ -4646,7 +4646,7 @@ const ARMES_MELEE = [
         // Champion ou Sergent ayant le Trait Dark Angels, +5 Points
         // par Figurine.
         nom: "Lame de Caliban",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Brèche (5+)",
         traits: "Épée de l'Ordre",
       },
@@ -4671,7 +4671,7 @@ const ARMES_MELEE = [
       {
         // Arme de l'Unité Excindio (Dark Angels).
         nom: "Griffes Excindio",
-        stats: ["1", "A", "+1", "3", "2"],
+        stats: ["I", "A", "+1", "3", "2"],
         regles: "Brèche (5+), Fauchage (2)",
         traits: "Énergétique",
       },
@@ -4695,7 +4695,7 @@ const ARMES_MELEE = [
         // épée tronçonneuse pour toute Figurine ayant le Trait Space
         // Wolves, +2 Points par Figurine.
         nom: "Hache de Fenris",
-        stats: ["1", "A", "+1", "-", "1"],
+        stats: ["I", "A", "+1", "-", "1"],
         regles: "Fauchage (1)",
         traits: "-",
       },
@@ -4705,7 +4705,7 @@ const ARMES_MELEE = [
         // ou Champion ayant le Trait Space Wolves, +5 Points par
         // Figurine.
         nom: "Épée de givre",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (5+), Fauchage (1)",
         traits: "Énergétique",
       },
@@ -4722,7 +4722,7 @@ const ARMES_MELEE = [
         // ou Champion ayant le Trait Space Wolves, +5 Points par
         // Figurine.
         nom: "Griffe de givre",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (4+), Fauchage (1), Lacération (6+)",
         traits: "Énergétique",
       },
@@ -4739,21 +4739,21 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Geigor Main Terrible, Space Wolves).
         nom: "La Main Terrible",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (4+), Lacération (5+)",
         traits: "Énergétique",
       },
       {
         // Arme de personnage (Hvarl Lamerouge, Space Wolves).
         nom: "Fend l'Âtre",
-        stats: ["1", "A", "+2", "2", "2"],
+        stats: ["I", "A", "+2", "2", "2"],
         regles: "Fléau des Blindages",
         traits: "Énergétique",
       },
       {
         // Arme de personnage (Shadrak Meduson, Iron Hands).
         nom: "Gladius énergétique albien",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Brèche (6+)",
         traits: "Énergétique",
       },
@@ -4774,7 +4774,7 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Émissaire Noir, Sons of Horus).
         nom: "Sceptre de Sombre Autorité",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Touche Critique (6+)",
         traits: "Énergétique",
       },
@@ -4789,7 +4789,7 @@ const ARMES_MELEE = [
         // Arme de personnage (Horus Aximand, « Deuil-de-Tout »,
         // Sons of Horus).
         nom: "Deuil-de-Tout",
-        stats: ["1", "A", "+1", "2", "2"],
+        stats: ["I", "A", "+1", "2", "2"],
         regles: "Touche Critique (6+)",
         traits: "Énergétique",
       },
@@ -4878,7 +4878,7 @@ const ARMES_MELEE = [
         // Non encore câblée sur une Unité générique de Légion (voir
         // CLAUDE.md, section Word Bearers).
         nom: "Arme Souillée",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (6+), Phage (F)",
         traits: "Psychique",
       },
@@ -4993,7 +4993,7 @@ const ARMES_MELEE = [
         // Arme de personnage (Armillus Dynat, Alpha Legion) : profil Le
         // Prince, voir aussi Le Prophète ci-dessous.
         nom: "Le Prince",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (5+), Coup de Tonnerre",
         traits: "Énergétique",
       },
@@ -5065,7 +5065,7 @@ const ARMES_MELEE = [
       },
       {
         nom: "Lame de guerre Tempest",
-        stats: ["1", "A", "F", "2", "2"],
+        stats: ["I", "A", "F", "2", "2"],
         regles: "Fauchage (6), En Feu (2)",
         traits: "Énergétique",
       },
@@ -5277,7 +5277,7 @@ const ARMES_MELEE = [
         // sont celles d'une arme de Mêlée — coquille du PDF source,
         // transcrite ici dans la bonne table.
         nom: "Rime-shard",
-        stats: ["1", "A", "+2", "2", "1"],
+        stats: ["I", "A", "+2", "2", "1"],
         regles: "-",
         traits: "Énergétique",
       },
@@ -5321,7 +5321,7 @@ const ARMES_MELEE = [
         // profil Coups de décapitation, voir aussi Coups de fendoir
         // ci-dessous.
         nom: "Lames du Phénicien — Coups de décapitation",
-        stats: ["1", "A", "F", "2", "2"],
+        stats: ["I", "A", "F", "2", "2"],
         regles: "Touche Critique (6+), Atout du Duelliste (1)",
         traits: "-",
       },
@@ -5338,7 +5338,7 @@ const ARMES_MELEE = [
         // Arme de personnage (Nathaniel Garro, Knight-Errant — PDF
         // « Knight-Errant »). Nom propre (Latin), gardé tel quel.
         nom: "Libertas",
-        stats: ["1", "A", "+1", "2", "1"],
+        stats: ["I", "A", "+1", "2", "1"],
         regles: "Touche Critique (6+), Atout du Duelliste (2)",
         traits: "Énergétique",
       },
@@ -5437,7 +5437,7 @@ const ARMES_MELEE = [
         // Arme du Mortificator (Legacies, générique Legiones Astartes) :
         // voir js/unites-data.js.
         nom: "Bâton Corposant",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Choc (Fixée, Sonnée, Supprimée)",
         traits: "-",
       },
@@ -5445,21 +5445,21 @@ const ARMES_MELEE = [
         // Arme de personnage (Kaedes Nex, Raven Guard) : profil de
         // Mêlée, voir aussi son profil de Tir dans Armes de Tir.
         nom: "Canons de poing Fulcrum (Mêlée)",
-        stats: ["1", "+1", "6", "2", "1"],
+        stats: ["I", "+1", "6", "2", "1"],
         regles: "Lacération (5+)",
         traits: "-",
       },
       {
         // Arme de personnage (Capitaine Lucius, Emperor's Children).
         nom: "Lames de Lucius",
-        stats: ["1", "A", "F", "2", "2"],
+        stats: ["I", "A", "F", "2", "2"],
         regles: "Atout du Duelliste (1)",
         traits: "-",
       },
       {
         // Arme de l'Escouade de Lames Palatines (Emperor's Children).
         nom: "Lame palatine",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Brèche (5+), Atout du Duelliste (1)",
         traits: "-",
       },
@@ -5481,7 +5481,7 @@ const ARMES_MELEE = [
       {
         // Arme de Freki et Geri, les loups de Leman Russ (Space Wolves).
         nom: "Crocs et Griffes",
-        stats: ["1", "A", "F", "4", "2"],
+        stats: ["I", "A", "F", "4", "2"],
         regles: "Brèche (6+)",
         traits: "-",
       },
@@ -5489,7 +5489,7 @@ const ARMES_MELEE = [
         // Arme de l'Unité Meute de Loups Fenrisiens (Space Wolves) :
         // profil plus modeste que celui de Freki/Geri ci-dessus.
         nom: "Crocs et griffes de loup",
-        stats: ["1", "A", "F", "5", "1"],
+        stats: ["I", "A", "F", "5", "1"],
         regles: "-",
         traits: "-",
       },
@@ -5565,7 +5565,7 @@ const ARMES_MELEE = [
       {
         // Arme de personnage (Sigismund, Imperial Fists).
         nom: "L'Épée Noire",
-        stats: ["1", "A", "+2", "2", "1"],
+        stats: ["I", "A", "+2", "2", "1"],
         regles: "Touche Critique (6+), Atout du Duelliste (2)",
         traits: "-",
       },
@@ -5608,7 +5608,7 @@ const ARMES_MELEE = [
       {
         // Arme de la Cohorte d'Ursarax.
         nom: "Paire de griffes d'Ursarax",
-        stats: ["1", "+1", "+2", "3", "2"],
+        stats: ["I", "+1", "+2", "3", "2"],
         regles: "Lacération (5+)",
         traits: "-",
       },
@@ -5628,7 +5628,7 @@ const ARMES_MELEE = [
       {
         // Arme de l'Escadron de Stratos Vultarax.
         nom: "Serres dendrites",
-        stats: ["1", "A", "+1", "3", "1"],
+        stats: ["I", "A", "+1", "3", "1"],
         regles: "Lacération (5+)",
         traits: "-",
       },
@@ -5664,7 +5664,7 @@ const ARMES_MELEE = [
         // Profil de Mêlée : possède aussi un profil de Tir (voir Armes
         // de Tir ci-dessus).
         nom: "Lance-choc (Mêlée)",
-        stats: ["1", "A", "+1", "2", "4"],
+        stats: ["I", "A", "+1", "2", "4"],
         regles: "Impact (MI & D), Choc (Sonnée)",
         traits: "Électro",
       },
@@ -5708,13 +5708,13 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "Pince de siège Gyges",
-        stats: ["1", "A", "+5", "3", "3"],
+        stats: ["I", "A", "+5", "3", "3"],
         regles: "Brise-blindage (5+), Brèche (5+)",
         traits: "Énergétique",
       },
       {
         nom: "Paire de pinces de siège Gyges",
-        stats: ["1", "A", "+6", "3", "4"],
+        stats: ["I", "A", "+6", "3", "4"],
         regles: "Brise-blindage (5+), Brèche (5+)",
         traits: "Énergétique",
       },
@@ -5866,7 +5866,7 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "Serre énergétique solarite",
-        stats: ["1", "A", "F", "2", "1"],
+        stats: ["I", "A", "F", "2", "1"],
         regles: "Touche Critique (6+), Fauchage (2)",
         traits: "Énergétique",
       },
@@ -5884,13 +5884,13 @@ const ARMES_MELEE = [
       },
       {
         nom: "Ceste de Telemon",
-        stats: ["1", "A", "+3", "2", "3"],
+        stats: ["I", "A", "+3", "2", "3"],
         regles: "Touche Critique (6+), Choc (Fixée), Fléau des Blindages",
         traits: "Énergétique",
       },
       {
         nom: "Paire de cestes de Telemon",
-        stats: ["1", "+1", "+3", "2", "4"],
+        stats: ["I", "+1", "+3", "2", "4"],
         regles: "Touche Critique (6+), Choc (Fixée), Fléau des Blindages",
         traits: "Énergétique",
       },
@@ -5902,19 +5902,19 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "Lance adrasite¹",
-        stats: ["1", "A", "+1", "2", "1"],
+        stats: ["I", "A", "+1", "2", "1"],
         regles: "Impact (MA)",
         traits: "Énergétique",
       },
       {
         nom: "Lance pyrithite¹",
-        stats: ["1", "A", "+1", "2", "1"],
+        stats: ["I", "A", "+1", "2", "1"],
         regles: "Impact (MA)",
         traits: "Énergétique",
       },
       {
         nom: "La Lance Apollonienne (Mêlée)",
-        stats: ["1", "A", "+2", "2", "2"],
+        stats: ["I", "A", "+2", "2", "2"],
         regles: "Touche Critique (5+), Atout du Duelliste (2), Impact (MA)",
         traits: "Énergétique",
       },
@@ -5927,7 +5927,7 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "L'Épée de l'Oubli",
-        stats: ["1", "A", "+2", "2", "2"],
+        stats: ["I", "A", "+2", "2", "2"],
         regles: "Touche Critique (6+), Atout du Duelliste (2)",
         traits: "-",
       },
@@ -5939,7 +5939,7 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "Lame Nemesii",
-        stats: ["1", "A", "F", "2", "1"],
+        stats: ["I", "A", "F", "2", "1"],
         regles: "Touche Critique (5+), Lacération (5+)",
         traits: "-",
       },
@@ -5975,7 +5975,7 @@ const ARMES_MELEE = [
       },
       {
         nom: "Lame d'Assassin",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (6+)",
         traits: "Énergétique",
       },
@@ -5990,7 +5990,7 @@ const ARMES_MELEE = [
     armes: [
       {
         nom: "Lame du Souverain",
-        stats: ["1", "A", "F", "2", "2"],
+        stats: ["I", "A", "F", "2", "2"],
         regles: "Phage (F), Fauchage (1)",
         traits: "Immatériel",
       },
@@ -6002,7 +6002,7 @@ const ARMES_MELEE = [
       },
       {
         nom: "Lame du Hiérarque",
-        stats: ["1", "A", "F", "2", "2"],
+        stats: ["I", "A", "F", "2", "2"],
         regles: "Atout du Duelliste (1), Touche Critique (6+)",
         traits: "Immatériel",
       },
@@ -6014,7 +6014,7 @@ const ARMES_MELEE = [
       },
       {
         nom: "Lame du Héraut",
-        stats: ["1", "A", "F", "3", "1"],
+        stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (5+), Lacération (6+)",
         traits: "Immatériel",
       },

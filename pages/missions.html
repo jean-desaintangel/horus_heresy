@@ -35,7 +35,7 @@
     <link rel="alternate" hreflang="x-default" href="https://lagrandecroisade.fr/pages/missions.html" />
     <meta
       name="description"
-      content="Missions Horus Heresy 3e édition : missions légendaires Ignis Sector Assault (massacre du site d'atterrissage d'Isstvan V) et The Charge of the Khalekaorus (Paramar V), The Fall of the Domus Tenebri, Path of the Unforgiven (Zone Mortalis), Ambush at Rho:19 (Tallarn), The Vaults of Tharsis (Mars), cinq missions narratives — Armatura, Baal, Inwit, Terros IV, Nuceria —, missions Onslaught, pack de missions Leviathan avec Atouts de champ de bataille, pack Armoured Spearhead (Clash of Iron, Reconnaissance in Force), Environnement toxique et Core Mission Pack Imperium at War (neuf missions de base Ravitaillement, Annihilation et Conquête, six cartes de déploiement)."
+      content="Missions Horus Heresy 3e édition : missions légendaires Ignis Sector Assault (massacre du site d'atterrissage d'Isstvan V) et The Charge of the Khalekaorus (Paramar V), The Fall of the Domus Tenebri, Path of the Unforgiven (Zone Mortalis), Ambush at Rho:19 (Tallarn), The Vaults of Tharsis (Mars), cinq missions narratives — Armatura, Baal, Inwit, Terros IV, Nuceria —, missions Onslaught, pack de missions Leviathan avec Atouts de champ de bataille, pack Armoured Spearhead (Clash of Iron, Reconnaissance in Force), pack Relic Hunt (Rewards of Battle, Salvage Site, Seize the Spoils), Environnement toxique et Core Mission Pack Imperium at War (neuf missions de base Ravitaillement, Annihilation et Conquête, six cartes de déploiement)."
     />
     <!-- Polices auto-hébergées via css/style.css (RGPD : aucune requête
          vers Google Fonts) ; préchargement de la police du texte courant. -->
@@ -129,12 +129,13 @@
 
       <div class="encadre">
         <p>
-          Vingt-huit scénarios prêts à jouer : six
+          Trente et un scénarios prêts à jouer : six
           <strong>missions légendaires</strong> officielles, cinq
           <strong>missions narratives</strong> centrées sur l’armure Terminator
           saturnine, trois <strong>missions Onslaught</strong>, trois
           <strong>missions Leviathan</strong>, deux
-          <strong>missions Armoured Spearhead</strong> et neuf
+          <strong>missions Armoured Spearhead</strong>, trois
+          <strong>missions Relic Hunt</strong> et neuf
           <strong>missions de base</strong> du pack
           <a href="#imperium-at-war">Imperium at War</a> — des formats à part,
           dont les règles communes sont regroupées dans leur propre panneau.
@@ -150,7 +151,7 @@
           <em>The Battle for the Signus Cluster</em> ;
           <em>Ambush at Rho:19</em>, le pack Armoured Spearhead et
           l’Environnement toxique, du Journal Tactica
-          <em>Battle of Tallarn</em> ; <em>The Vaults of Tharsis</em>, du
+          <em>Battle of Tallarn</em> ; <em>The Vaults of Tharsis</em> et le pack Relic Hunt, du
           Journal Tactica <em>Skitarii, The Steel Hand of Mars</em>.
         </p>
         <p>
@@ -383,6 +384,45 @@
             <p>
               Terrain Difficile ravagé par le phage : Test d’Endurance et
               Statut Sonnée pour qui le traverse.
+            </p>
+          </a>
+        </div>
+
+        <h3 class="sous-titre">
+          Pack de missions Relic Hunt — Journal Tactica
+          <em>Skitarii, The Steel Hand of Mars</em>
+        </h3>
+        <div class="grille-missions">
+          <a class="carte-mission" href="#relic-hunt">
+            <h3>Règles générales</h3>
+            <p class="mission-lieu">Relic Hunt · Pack de missions</p>
+            <p>
+              Séquence de mission, Objectifs Reliques à analyser, Mort subite
+              et règles spéciales du pack.
+            </p>
+          </a>
+          <a class="carte-mission" href="#rewards-of-battle">
+            <h3>Rewards of Battle</h3>
+            <p class="mission-lieu">Relic Hunt · Mission 1</p>
+            <p>
+              Cinq reliques alignées au centre, entre deux zones de
+              déploiement en triangle ; gare aux artefacts instables.
+            </p>
+          </a>
+          <a class="carte-mission" href="#salvage-site">
+            <h3>Salvage Site</h3>
+            <p class="mission-lieu">Relic Hunt · Mission 2</p>
+            <p>
+              La cargaison d’un cargo écrasé, éparpillée entre deux armées
+              déployées par les petits bords.
+            </p>
+          </a>
+          <a class="carte-mission" href="#seize-the-spoils">
+            <h3>Seize the Spoils</h3>
+            <p class="mission-lieu">Relic Hunt · Mission 3</p>
+            <p>
+              Quatre tours pour piller un convoyeur déraillé avant que ses
+              reliques ne soient épuisées.
             </p>
           </a>
         </div>
@@ -5918,6 +5958,719 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- ============ RELIC HUNT — RÈGLES DU PACK ============ -->
+      <section id="relic-hunt">
+        <h2 class="section-titre">
+          <button
+            type="button"
+            class="section-toggle"
+            aria-expanded="false"
+            aria-controls="relic-hunt-corps"
+          >
+            <span>Pack de missions Relic Hunt — règles générales</span>
+            <span class="chevron" aria-hidden="true">❯</span>
+          </button>
+        </h2>
+
+        <div class="section-corps" id="relic-hunt-corps">
+          <ul class="mission-etiquettes">
+            <li>
+              <span class="etiquette-mission"
+                >Journal Tactica : Skitarii, The Steel Hand of Mars</span
+              >
+            </li>
+            <li><span class="etiquette-mission">Pack Relic Hunt</span></li>
+            <li><span class="etiquette-mission">3000 points</span></li>
+          </ul>
+
+          <p class="mission-accroche">
+            Des objectifs variables à capturer et à tenir, pour des batailles
+            dynamiques qui changent sans cesse.
+          </p>
+
+          <p>
+            Les missions Relic Hunt sont pensées pour les joueurs qui
+            commencent à bien connaître les règles fondamentales. Elles sont
+            équilibrées pour le jeu compétitif comme pour le jeu détendu, et
+            permettent de tirer pleinement parti des options tactiques des
+            règles de <em>Warhammer: The Horus Heresy</em>. Qu’on les joue en
+            partie isolée ou dans une campagne, on suit la séquence
+            ci-dessous, chaque étape étant entièrement terminée avant de passer
+            à la suivante.
+          </p>
+
+          <div class="encadre-attention">
+            <p>
+              Ces règles s’appliquent aux trois missions
+              <a href="#rewards-of-battle">Rewards of Battle</a>,
+              <a href="#salvage-site">Salvage Site</a> et
+              <a href="#seize-the-spoils">Seize the Spoils</a> : lisez-les une
+              fois, elles ne sont pas répétées sur chaque fiche.
+            </p>
+          </div>
+
+          <div class="mission-blocs">
+            <div class="mission-bloc">
+              <h3>Séquence de mission Relic Hunt</h3>
+              <ol>
+                <li>Choisir la mission Relic Hunt.</li>
+                <li>Choisir les armées.</li>
+                <li>Préparer le champ de bataille.</li>
+                <li>Déployer les objectifs.</li>
+                <li>Choisir la carte de déploiement.</li>
+                <li>Déclarer les Réserves de mission.</li>
+                <li>Déployer les armées.</li>
+                <li>Jouer la mission Relic Hunt.</li>
+                <li>Désigner le vainqueur.</li>
+              </ol>
+
+              <h3>1. Choisir la mission</h3>
+              <p>
+                Les joueurs choisissent d’un commun accord l’une des missions
+                Relic Hunt, ou lancent un dé sur la table suivante :
+              </p>
+              <div class="table-scroll">
+                <table>
+                  <caption class="sr-only">
+                    Table des missions Relic Hunt
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">D6</th>
+                      <th scope="col">Mission</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1-2</td>
+                      <td><a href="#rewards-of-battle">Rewards of Battle</a></td>
+                    </tr>
+                    <tr>
+                      <td>3-4</td>
+                      <td><a href="#salvage-site">Salvage Site</a></td>
+                    </tr>
+                    <tr>
+                      <td>5-6</td>
+                      <td><a href="#seize-the-spoils">Seize the Spoils</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3>2. Choisir les armées</h3>
+              <p>
+                Chaque joueur établit sa liste d’armée — toutes les figurines,
+                unités et options qu’elle comprend — avec une
+                <strong>Limite de Points de 3000 points</strong>, comme à
+                l’étape Choisir les armées de la séquence de mission de base.
+              </p>
+
+              <h3>3. Préparer le champ de bataille</h3>
+              <p>
+                Au début de l’étape 3, les joueurs délimitent une surface plane
+                de <strong>120 × 180 cm (4′ × 6′)</strong>, avec un peu de place
+                autour pour les accessoires, les dés, les Réserves et les
+                figurines retirées du jeu. Ils placent ensuite les décors selon
+                les règles de l’étape Préparer le champ de bataille de la
+                séquence de mission de base.
+              </p>
+
+              <h3>4. Déployer les objectifs</h3>
+              <p>
+                Les joueurs mettent en place tous les objectifs exigés par la
+                mission choisie à l’étape 1 ; chaque mission précise comment.
+              </p>
+            </div>
+
+            <div class="mission-bloc">
+              <h3>5. Choisir la carte de déploiement (étape facultative)</h3>
+              <p>
+                Chaque mission Relic Hunt a sa carte de déploiement par défaut.
+                Pour plus de variété, les joueurs peuvent en prendre une autre :
+                ils choisissent d’un commun accord l’une des cartes Relic Hunt,
+                ou lancent un dé sur la table suivante.
+              </p>
+              <div class="table-scroll">
+                <table>
+                  <caption class="sr-only">
+                    Table des cartes de déploiement Relic Hunt
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">D6</th>
+                      <th scope="col">Carte de déploiement</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>1-2</td>
+                      <td>
+                        <a href="#rewards-of-battle">Clash of the Line</a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>3-4</td>
+                      <td><a href="#salvage-site">Breakthrough</a></td>
+                    </tr>
+                    <tr>
+                      <td>5-6</td>
+                      <td><a href="#seize-the-spoils">Dawn of War</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>
+                <em>Le livre indique « 4-6 » pour Dawn of War, ce qui chevauche
+                Breakthrough (3-4) : coquille probable pour 5-6.</em>
+              </p>
+              <p>
+                Une fois la carte connue, chaque joueur reçoit une zone de
+                déploiement. Toutes les cartes Relic Hunt ont une
+                <strong>zone A</strong> et une <strong>zone B</strong> : les
+                deux joueurs lancent un dé, le plus haut prend la zone A, le
+                plus bas la zone B. En cas d’égalité, on relance jusqu’à ce
+                qu’un joueur fasse plus que l’autre.
+              </p>
+
+              <h3>6. Déclarer les Réserves de mission</h3>
+              <p>
+                Les joueurs effectuent un jet. Le perdant déclare d’abord les
+                unités qu’il compte placer en Réserves ; une fois celles-ci
+                notées sur sa liste d’armée, le gagnant fait de même. Chaque
+                joueur doit déployer au moins une unité sur le champ de bataille
+                au début de la partie, sauf Règle Spéciale contraire.
+              </p>
+              <p>
+                Durant l’étape 7, d’autres unités ne peuvent être ajoutées aux
+                Réserves que s’il n’existe aucune position où leur Joueur en
+                Contrôle peut légitimement les déployer selon les règles de
+                déploiement : elles y sont alors placées immédiatement.
+              </p>
+
+              <h3>7. Déployer les armées</h3>
+              <p>
+                Les joueurs effectuent un jet. Le perdant déploie toutes les
+                unités de son armée qui ne sont pas en Réserves dans la zone de
+                déploiement qui lui a été attribuée à l’étape 5. Une unité qui
+                ne peut pas y être légitimement déployée est placée en Réserves
+                — si la règle spéciale de mission <em>Réserves</em> n’est pas
+                utilisée, elle est mise de côté et ne participe pas à la
+                mission, sans compter comme retirée comme perte. Les règles de
+                déploiement sont celles du Core Mission Pack (page 306 du livre
+                de règles <em>Age of Darkness</em>).
+              </p>
+
+              <h3>8. Jouer la mission</h3>
+              <p>
+                Le joueur qui a déployé en premier à l’étape 7 joue le premier
+                tour de joueur. Toutes les missions Relic Hunt se jouent en
+                <strong>cinq tours de bataille</strong> (sauf mention contraire
+                de la mission) ; à la fin du dernier, la bataille s’arrête.
+              </p>
+              <div class="mission-regle">
+                <h4>Mort subite (<em>Sudden Death</em>)</h4>
+                <p>
+                  Si, à la fin d’un tour de bataille, un joueur n’a plus aucune
+                  figurine sur le champ de bataille, la bataille s’arrête
+                  aussitôt, quel que soit le nombre de tours joués. Les
+                  figurines en Réserves ne comptent pas comme « sur le champ de
+                  bataille » ; celles d’une unité qui comprend des figurines au
+                  Statut Tactique En Déroute, ou embarquées dans un Transport,
+                  un Bâtiment ou une Fortification, comptent. Le vainqueur est
+                  toujours désigné aux points de victoire marqués jusque-là,
+                  mais le joueur qui a encore des figurines sur le champ de
+                  bataille marque <strong>3 points de victoire</strong>
+                  supplémentaires.
+                </p>
+              </div>
+
+              <h3>9. Désigner le vainqueur</h3>
+              <p>
+                Une fois tous les tours de bataille joués, le vainqueur est
+                désigné par les points de victoire marqués, soit avec l’objectif
+                principal, soit avec les objectifs secondaires — l’objectif
+                principal rapportant en général le plus. Le joueur qui a le plus
+                de points de victoire l’emporte ; en cas d’égalité, la partie
+                est nulle.
+              </p>
+            </div>
+          </div>
+
+          <div class="mission-blocs">
+            <div class="mission-bloc">
+              <h3>Objectifs Reliques</h3>
+              <p>
+                Chaque mission Relic Hunt demande de contrôler des
+                <strong>Objectifs Reliques</strong> pour marquer des points de
+                victoire. Représentés par des marqueurs d’objectif, ils figurent
+                un objet de valeur à récupérer : une pièce d’archéotech, une
+                épave ou une technologie récupérable, une banque de données
+                chiffrée capable de faire basculer la guerre…
+              </p>
+              <p>
+                Un Marqueur de Relique est représenté par un jeton d’objectif
+                (comme ceux de la boîte <em>Age of Darkness: Saturnine</em>) ou
+                par un socle de 32 mm. Il est traité comme un marqueur d’objectif
+                du Core Mission Pack, et contrôlé ou contesté de la même façon.
+              </p>
+              <h4>Valeur des Objectifs Reliques</h4>
+              <p>
+                Contrairement aux objectifs des missions de base, les Marqueurs
+                de Relique n’ont pas de valeur au début de la bataille (sauf
+                mention contraire) : elle est fixée quand le marqueur est
+                analysé (voir <em>Valeur inconnue</em>). Une fois fixée, c’est
+                le nombre de points de victoire marqués quand une unité contrôle
+                ce marqueur lors de la Sous-phase de Victoire. Les Règles
+                Spéciales <strong>Ligne (X)</strong> et
+                <strong>Avant-garde (X)</strong> peuvent beaucoup peser sur les
+                points marqués avec les Objectifs Reliques.
+              </p>
+
+              <h3>Objectifs secondaires Relic Hunt</h3>
+              <p>
+                Conditions facultatives qui, une fois remplies, rapportent des
+                points de victoire supplémentaires. Chaque mission indique
+                celles qu’elle utilise ; en plus des objectifs secondaires de
+                base, le pack ajoute :
+              </p>
+              <ul>
+                <li>
+                  <strong>Aucune pierre laissée en place (X)</strong>
+                  (<em>No Stone Unturned</em>) : le joueur qui a analysé le plus
+                  d’Objectifs Reliques au total marque X points de victoire à la
+                  fin de la bataille.
+                </li>
+                <li>
+                  <strong>Terre ensanglantée (X)</strong>
+                  (<em>Bloody Ground</em>) : le joueur qui a détruit le plus
+                  d’unités ennemies à la fin de la bataille marque X points de
+                  victoire. Les unités au Statut En Déroute à la fin de la
+                  bataille comptent comme détruites pour cet objectif.
+                </li>
+              </ul>
+            </div>
+
+            <div class="mission-bloc">
+              <h3>Règles spéciales de mission Relic Hunt</h3>
+              <p>
+                Elles ne s’appliquent que dans les missions qui les citent, et
+                priment sur certains points des règles de base. Elles
+                s’ajoutent aux règles spéciales de mission des missions de base
+                (page 310 du livre de règles <em>Age of Darkness</em>).
+              </p>
+
+              <div class="mission-regle">
+                <h4>Valeur inconnue (<em>Unknown Value</em>)</h4>
+                <p>
+                  <em>Les augures révèlent parfois les signes d’un reliquaire
+                  ou les champs de stase d’un caveau scellé, mais la vraie
+                  valeur d’une relique n’apparaît qu’une fois en main.</em>
+                </p>
+                <p>
+                  Les Marqueurs de Relique n’ont aucune valeur et ne peuvent pas
+                  être contrôlés tant qu’ils n’ont pas été analysés avec succès.
+                </p>
+                <p>
+                  À la fin de sa Phase de Mouvement, le Joueur Actif peut tenter
+                  d’analyser un ou plusieurs objectifs. Pour chacun, il choisit
+                  une unité qu’il contrôle, à <strong>3″ ou moins</strong> du
+                  centre du marqueur et non Verrouillée en Combat, et fait un
+                  <strong>Test d’Intelligence</strong> pour elle. En cas
+                  d’échec, rien ne se passe. En cas de réussite, l’objectif est
+                  analysé : sa valeur est égale à la marge de réussite du test,
+                  avec un minimum de <strong>1</strong> et un maximum de
+                  <strong>3</strong>.
+                </p>
+                <p>
+                  Juste après chaque fois qu’un joueur marque des points de
+                  victoire avec un objectif, la valeur de ce marqueur retombe à
+                  0 et il ne peut plus être contrôlé avant d’avoir été de
+                  nouveau analysé pour fixer sa nouvelle valeur.
+                </p>
+              </div>
+
+              <div class="mission-regle">
+                <h4>Artefacts instables (<em>Unstable Artefacts</em>)</h4>
+                <p>
+                  <em>Vieille de plusieurs millénaires, la technologie perdue
+                  peut devenir instable — cellules d’énergie qui fuient,
+                  champs de confinement qui cèdent —, à moins que leurs
+                  gardiens n’aient piégé de faux trésors pour blesser ou tuer
+                  quiconque voudrait les emporter.</em>
+                </p>
+                <p>
+                  Si le Test d’Intelligence fait pour analyser un Marqueur de
+                  Relique est raté avec un <strong>double</strong>, l’unité qui
+                  l’a fait subit <strong>D3+3 Touches automatiques</strong> de
+                  Force 8, PA 2 et Dégâts 1.
+                </p>
+              </div>
+
+              <div class="mission-regle">
+                <h4>Augures de surveillance (<em>Surveillance Augurs</em>)</h4>
+                <p>
+                  <em>Par interpolation de données et triangulation de
+                  références, on peut dresser un portrait fidèle de la région
+                  alentour, et les commandants avisés comprennent mieux le
+                  terrain et les trésors qu’il recèle.</em>
+                </p>
+                <p>
+                  Avant le premier tour de la bataille, le joueur qui ne joue
+                  pas le premier tour de joueur peut choisir un Marqueur de
+                  Relique et le déplacer de <strong>6″</strong> au plus, sans le
+                  placer dans un Terrain Infranchissable ni sous le socle d’une
+                  figurine.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== REWARDS OF BATTLE ===================== -->
+      <section id="rewards-of-battle">
+        <h2 class="section-titre">
+          <button
+            type="button"
+            class="section-toggle"
+            aria-expanded="false"
+            aria-controls="rewards-of-battle-corps"
+          >
+            <span>Rewards of Battle — Relic Hunt 1</span>
+            <span class="chevron" aria-hidden="true">❯</span>
+          </button>
+        </h2>
+
+        <div class="section-corps" id="rewards-of-battle-corps">
+          <ul class="mission-etiquettes">
+            <li>
+              <span class="etiquette-mission"
+                >Journal Tactica : Skitarii, The Steel Hand of Mars</span
+              >
+            </li>
+            <li><span class="etiquette-mission">Relic Hunt</span></li>
+            <li><span class="etiquette-mission">5 tours de bataille</span></li>
+          </ul>
+
+          <p class="mission-accroche">
+            Le champ de bataille est une source inépuisable de reliques technologiques, mais seules la victoire et la domination du terrain permettent d’en revendiquer le butin.
+          </p>
+
+          <div class="mission-blocs">
+            <div class="mission-bloc">
+              <h3>Conditions de victoire</h3>
+              <h4>Objectif principal</h4>
+              <ul>
+                <li>Capturer les Marqueurs de Relique.</li>
+              </ul>
+              <h4>Objectifs secondaires</h4>
+              <ul>
+                <li>Aucune pierre laissée en place (2) (<em>No Stone Unturned</em>)</li>
+                <li>Terre ensanglantée (2) (<em>Bloody Ground</em>)</li>
+              </ul>
+              <p>
+                Lors de la Sous-phase de Victoire de chacun de ses tours, le
+                Joueur Actif peut marquer des points de victoire s’il contrôle
+                des Marqueurs de Relique (les joueurs peuvent aussi marquer des
+                points avec les
+                <a href="#relic-hunt">objectifs secondaires Relic Hunt</a>).
+              </p>
+              <p>
+                À la fin du <strong>tour de bataille 5</strong>, le
+                joueur qui a le plus de points de victoire l’emporte.
+              </p>
+            </div>
+
+            <div class="mission-bloc">
+              <h3>Règles spéciales de mission</h3>
+              <p>
+                <strong>Valeur inconnue</strong>, <strong>Artefacts instables</strong> et <strong>Augures de surveillance</strong> (voir les <a href="#relic-hunt">règles du pack</a>),
+                et la règle spéciale de mission de base
+                <strong>Réserves</strong> (livre de règles
+                <em>Age of Darkness</em>).
+              </p>
+              <h3>Marqueurs d’objectif</h3>
+              <p>
+                Cette mission utilise <strong>cinq Marqueurs de
+                Relique</strong>, placés comme indiqué sur la carte de
+                déploiement. Ils n’ont aucune valeur et ne peuvent pas être
+                contrôlés tant qu’un des joueurs ne les a pas analysés.
+              </p>
+              <p>
+                Si un marqueur ne peut pas être placé à l’endroit indiqué à
+                cause d’un Terrain Infranchissable, il est placé aussi près que
+                possible de cet endroit, sans être rapproché du bord de champ
+                de bataille le plus proche.
+              </p>
+            </div>
+          </div>
+
+          <figure class="carte-deploiement">
+            <h3>Carte de déploiement — Clash of the Line</h3>
+            <svg
+              viewBox="0 0 860 600"
+              role="img"
+              aria-label="Table de 72 pouces sur 48 pouces. La zone de déploiement B est un triangle le long du grand bord supérieur, du coin supérieur gauche jusqu’à 24 pouces de hauteur sur le bord droit. La zone A est le triangle symétrique le long du grand bord inférieur. Cinq Marqueurs de Relique sont alignés sur la ligne médiane horizontale, espacés de 12 pouces, le central au centre de la table."
+            >
+              <polygon class="zone-deploiement" points="70,50 790,50 790,290" />
+              <polygon class="zone-deploiement" points="70,290 790,530 70,530" />
+              <rect class="trait-table" x="70" y="50" width="720" height="480" />
+              <line class="secteur-ligne" x1="430" y1="50" x2="430" y2="530" />
+              <line class="secteur-ligne" x1="70" y1="290" x2="790" y2="290" />
+              <circle class="marqueur-objectif" cx="190" cy="290" r="10" />
+              <circle class="marqueur-objectif" cx="310" cy="290" r="10" />
+              <circle class="marqueur-objectif" cx="430" cy="290" r="10" />
+              <circle class="marqueur-objectif" cx="550" cy="290" r="10" />
+              <circle class="marqueur-objectif" cx="670" cy="290" r="10" />
+              <text class="etiquette-zone" x="660" y="110" text-anchor="middle">B</text>
+              <text class="etiquette-zone" x="200" y="500" text-anchor="middle">A</text>
+              <text x="770" y="175" text-anchor="end">24"</text>
+              <text x="90" y="415">24"</text>
+              <text x="250" y="320" text-anchor="middle">12"</text>
+              <text x="550" y="320" text-anchor="middle">12"</text>
+              <text x="430" y="590" text-anchor="middle">72" × 48"</text>
+            </svg>
+            <figcaption>
+              Deux triangles opposés : la zone B part du coin supérieur gauche jusqu’à 24″ sur le bord droit, la zone A du coin inférieur droit jusqu’à 24″ sur le bord gauche. Les cinq Marqueurs de Relique sont alignés sur la ligne médiane, à 12″ d’intervalle.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===================== SALVAGE SITE ===================== -->
+      <section id="salvage-site">
+        <h2 class="section-titre">
+          <button
+            type="button"
+            class="section-toggle"
+            aria-expanded="false"
+            aria-controls="salvage-site-corps"
+          >
+            <span>Salvage Site — Relic Hunt 2</span>
+            <span class="chevron" aria-hidden="true">❯</span>
+          </button>
+        </h2>
+
+        <div class="section-corps" id="salvage-site-corps">
+          <ul class="mission-etiquettes">
+            <li>
+              <span class="etiquette-mission"
+                >Journal Tactica : Skitarii, The Steel Hand of Mars</span
+              >
+            </li>
+            <li><span class="etiquette-mission">Relic Hunt</span></li>
+            <li><span class="etiquette-mission">5 tours de bataille</span></li>
+          </ul>
+
+          <p class="mission-accroche">
+            Deux forces convergent vers l’épave d’un cargo écrasé. Le contenu de sa soute est éparpillé alentour, et une lutte féroce s’engage pour récupérer la technologie relique au milieu de la carcasse tordue.
+          </p>
+
+          <div class="mission-blocs">
+            <div class="mission-bloc">
+              <h3>Conditions de victoire</h3>
+              <h4>Objectif principal</h4>
+              <ul>
+                <li>Capturer les Marqueurs de Relique.</li>
+              </ul>
+              <h4>Objectifs secondaires</h4>
+              <ul>
+                <li>Aucune pierre laissée en place (2) (<em>No Stone Unturned</em>)</li>
+                <li>Terre ensanglantée (2) (<em>Bloody Ground</em>)</li>
+              </ul>
+              <p>
+                Lors de la Sous-phase de Victoire de chacun de ses tours, le
+                Joueur Actif peut marquer des points de victoire s’il contrôle
+                des Marqueurs de Relique (les joueurs peuvent aussi marquer des
+                points avec les
+                <a href="#relic-hunt">objectifs secondaires Relic Hunt</a>).
+              </p>
+              <p>
+                À la fin du <strong>tour de bataille 5</strong>, le
+                joueur qui a le plus de points de victoire l’emporte.
+              </p>
+            </div>
+
+            <div class="mission-bloc">
+              <h3>Règles spéciales de mission</h3>
+              <p>
+                <strong>Valeur inconnue</strong> et <strong>Augures de surveillance</strong> (voir les <a href="#relic-hunt">règles du pack</a>),
+                et la règle spéciale de mission de base
+                <strong>Réserves</strong> (livre de règles
+                <em>Age of Darkness</em>).
+              </p>
+              <h3>Marqueurs d’objectif</h3>
+              <p>
+                Cette mission utilise <strong>cinq Marqueurs de
+                Relique</strong>, placés comme indiqué sur la carte de
+                déploiement. Ils n’ont aucune valeur et ne peuvent pas être
+                contrôlés tant qu’un des joueurs ne les a pas analysés.
+              </p>
+              <p>
+                Si un marqueur ne peut pas être placé à l’endroit indiqué à
+                cause d’un Terrain Infranchissable, il est placé aussi près que
+                possible de cet endroit, sans être rapproché du bord de champ
+                de bataille le plus proche.
+              </p>
+            </div>
+          </div>
+
+          <figure class="carte-deploiement">
+            <h3>Carte de déploiement — Breakthrough</h3>
+            <svg
+              viewBox="0 0 860 600"
+              role="img"
+              aria-label="Table de 72 pouces sur 48 pouces. La zone de déploiement A est un triangle appuyé sur tout le petit bord gauche, dont la pointe atteint 24 pouces au milieu de la table. La zone B est le triangle symétrique sur le petit bord droit. Un Marqueur de Relique au centre de la table et un dans chacun des quatre quarts."
+            >
+              <polygon class="zone-deploiement" points="70,50 310,290 70,530" />
+              <polygon class="zone-deploiement" points="790,50 550,290 790,530" />
+              <rect class="trait-table" x="70" y="50" width="720" height="480" />
+              <line class="secteur-ligne" x1="430" y1="50" x2="430" y2="530" />
+              <line class="secteur-ligne" x1="310" y1="290" x2="550" y2="290" />
+              <circle class="marqueur-objectif" cx="430" cy="290" r="10" />
+              <circle class="marqueur-objectif" cx="310" cy="170" r="10" />
+              <circle class="marqueur-objectif" cx="550" cy="170" r="10" />
+              <circle class="marqueur-objectif" cx="310" cy="410" r="10" />
+              <circle class="marqueur-objectif" cx="550" cy="410" r="10" />
+              <text class="etiquette-zone" x="110" y="300" text-anchor="middle">A</text>
+              <text class="etiquette-zone" x="750" y="300" text-anchor="middle">B</text>
+              <text x="190" y="280" text-anchor="middle">24"</text>
+              <text x="670" y="280" text-anchor="middle">24"</text>
+              <text x="430" y="590" text-anchor="middle">72" × 48"</text>
+            </svg>
+            <figcaption>
+              Deux triangles sur les petits bords, chacun profond de 24″ en son milieu. Un Marqueur de Relique au centre de la table ; les quatre autres, un dans chaque quart, ne sont pas cotés sur la carte du livre : leur position ici est indicative.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===================== SEIZE THE SPOILS ===================== -->
+      <section id="seize-the-spoils">
+        <h2 class="section-titre">
+          <button
+            type="button"
+            class="section-toggle"
+            aria-expanded="false"
+            aria-controls="seize-the-spoils-corps"
+          >
+            <span>Seize the Spoils — Relic Hunt 3</span>
+            <span class="chevron" aria-hidden="true">❯</span>
+          </button>
+        </h2>
+
+        <div class="section-corps" id="seize-the-spoils-corps">
+          <ul class="mission-etiquettes">
+            <li>
+              <span class="etiquette-mission"
+                >Journal Tactica : Skitarii, The Steel Hand of Mars</span
+              >
+            </li>
+            <li><span class="etiquette-mission">Relic Hunt</span></li>
+            <li><span class="etiquette-mission">4 tours de bataille</span></li>
+          </ul>
+
+          <p class="mission-accroche">
+            Un convoyeur magnétique trans-terrestre a déraillé dans une embuscade, et deux forces se ruent pour récupérer la précieuse cargaison qu’il transportait.
+          </p>
+
+          <div class="mission-blocs">
+            <div class="mission-bloc">
+              <h3>Conditions de victoire</h3>
+              <h4>Objectif principal</h4>
+              <ul>
+                <li>Capturer les Marqueurs de Relique.</li>
+              </ul>
+              <h4>Objectifs secondaires</h4>
+              <ul>
+                <li>Aucune pierre laissée en place (2) (<em>No Stone Unturned</em>)</li>
+                <li>Terre ensanglantée (2) (<em>Bloody Ground</em>)</li>
+              </ul>
+              <p>
+                Lors de la Sous-phase de Victoire de chacun de ses tours, le
+                Joueur Actif peut marquer des points de victoire s’il contrôle
+                des Marqueurs de Relique (les joueurs peuvent aussi marquer des
+                points avec les
+                <a href="#relic-hunt">objectifs secondaires Relic Hunt</a>).
+              </p>
+              <p>
+                À la fin du <strong>tour de bataille 4</strong>, le
+                joueur qui a le plus de points de victoire l’emporte.
+              </p>
+            </div>
+
+            <div class="mission-bloc">
+              <h3>Règles spéciales de mission</h3>
+              <p>
+                <strong>Valeur inconnue</strong>, <strong>Augures de surveillance</strong> et <strong>Extraction terminée</strong> (voir les <a href="#relic-hunt">règles du pack</a>),
+                et la règle spéciale de mission de base
+                <strong>Réserves</strong> (livre de règles
+                <em>Age of Darkness</em>).
+              </p>
+              <h3>Marqueurs d’objectif</h3>
+              <p>
+                Cette mission utilise <strong>cinq Marqueurs de
+                Relique</strong>, placés comme indiqué sur la carte de
+                déploiement. Ils n’ont aucune valeur et ne peuvent pas être
+                contrôlés tant qu’un des joueurs ne les a pas analysés.
+              </p>
+              <p>
+                Si un marqueur ne peut pas être placé à l’endroit indiqué à
+                cause d’un Terrain Infranchissable, il est placé aussi près que
+                possible de cet endroit, sans être rapproché du bord de champ
+                de bataille le plus proche.
+              </p>
+              <div class="mission-regle">
+                <h4>Extraction terminée (<em>Extraction Complete</em>)</h4>
+                <p>
+                  <em>Une fois le travail des technoarchéologues achevé, les
+                  antiques caveaux et arcologies de civilisations disparues,
+                  dépouillés de leurs reliques, perdent toute valeur et sont
+                  de nouveau abandonnés au temps.</em>
+                </p>
+                <p>
+                  Dès qu’un joueur marque des points de victoire en contrôlant
+                  un Marqueur de Relique, le Joueur Actif lance un dé. Si le
+                  résultat est <strong>inférieur ou égal au numéro du tour de
+                  bataille en cours</strong>, ce Marqueur de Relique est
+                  immédiatement retiré du jeu : il ne peut plus être contrôlé
+                  ni rapporter de points.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="carte-deploiement">
+            <h3>Carte de déploiement — Dawn of War</h3>
+            <svg
+              viewBox="0 0 860 600"
+              role="img"
+              aria-label="Table de 72 pouces sur 48 pouces. La zone de déploiement B est une bande de 12 pouces le long du grand bord supérieur, la zone A une bande de 12 pouces le long du grand bord inférieur. Cinq Marqueurs de Relique sont alignés en diagonale, du bas à gauche vers le haut à droite, espacés de 12 pouces, le central au centre de la table ; les deux extrêmes sont dans les zones de déploiement."
+            >
+              <rect class="zone-deploiement" x="70" y="50" width="720" height="120" />
+              <rect class="zone-deploiement" x="70" y="410" width="720" height="120" />
+              <rect class="trait-table" x="70" y="50" width="720" height="480" />
+              <line class="secteur-ligne" x1="430" y1="50" x2="430" y2="530" />
+              <line class="secteur-ligne" x1="70" y1="290" x2="790" y2="290" />
+              <line class="trait-pointille" x1="230" y1="423" x2="630" y2="157" />
+              <circle class="marqueur-objectif" cx="230" cy="423" r="10" />
+              <circle class="marqueur-objectif" cx="330" cy="357" r="10" />
+              <circle class="marqueur-objectif" cx="430" cy="290" r="10" />
+              <circle class="marqueur-objectif" cx="530" cy="223" r="10" />
+              <circle class="marqueur-objectif" cx="630" cy="157" r="10" />
+              <text class="etiquette-zone" x="250" y="120" text-anchor="middle">B</text>
+              <text class="etiquette-zone" x="250" y="490" text-anchor="middle">A</text>
+              <text x="770" y="115" text-anchor="end">12"</text>
+              <text x="770" y="475" text-anchor="end">12"</text>
+              <text x="430" y="590" text-anchor="middle">72" × 48"</text>
+            </svg>
+            <figcaption>
+              Deux bandes de 12″ le long des grands bords : B en haut, A en bas. Les cinq Marqueurs de Relique sont espacés de 12″ sur une diagonale passant par le centre de la table ; le livre ne cote pas son angle exact.
+            </figcaption>
+          </figure>
         </div>
       </section>
 

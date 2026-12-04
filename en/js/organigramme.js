@@ -2949,10 +2949,16 @@ const Organigramme = (() => {
   }
 
   // Coût des unités placées dans des Détachements Alliés (quota 50 %).
+  // « Vassaux des Seigneurs des Forges » (Liste d'Armée des Conclaves
+  // Skitarii, Journal Tactica Skitarii : The Steel Hand of Mars) : si le
+  // Détachement Principal est issu des Taghmata du Mechanicum, un
+  // Détachement Allié Conclaves Skitarii ne compte pas dans ce quota.
   function coutAllies() {
     let total = 0;
     for (const det of etat.detachements) {
       if (typeDe(det).id !== "allie") continue;
+      if (etat.faction === "mechanicum" && det.factionAlliee === "skitarii")
+        continue;
       for (const caseOrga of det.cases) {
         if (caseOrga.uniteUid !== null)
           total += coutInstanceParUid(caseOrga.uniteUid);
