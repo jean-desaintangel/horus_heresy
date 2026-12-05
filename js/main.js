@@ -1175,6 +1175,10 @@ const SOURCES_SITE = [
     href: "https://www.warhammer.com/fr-FR/shop/journal-tactica-the-battle-of-tallarn-p1-2026-eng",
   },
   {
+    texte: "Journal Tactica : Skitarii, The Steel Hand of Mars",
+    href: "https://www.warhammer.com/fr-FR/shop/journal-tactica-skitarii-steel-hand-of-mars-eng-sb-2026",
+  },
+  {
     texte: "Unités Legacies",
     href: "https://assets.warhammer-community.com/eng_30-10_thehorusheresy_aod_legacies-rosvjdnd1o-gqos8xkdx7.pdf",
   },
