@@ -37029,6 +37029,7 @@ const UNITES = [
           "Feel No Pain (5+)",
           "Controller (2)",
           "Master of Machines",
+          "Officer of the Line (2)",
           "Firing Protocols (2)",
         ],
         type: "Infantry (Command)",

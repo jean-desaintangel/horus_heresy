@@ -37029,6 +37029,7 @@ const UNITES = [
           "Insensible à la Douleur (5+)",
           "Contrôleur (2)",
           "Maître des Machines",
+          "Officier de Ligne (2)",
           "Protocoles de Tir (2)",
         ],
         type: "Infanterie (État-major)",
