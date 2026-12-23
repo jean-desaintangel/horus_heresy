@@ -3271,7 +3271,8 @@ function synchroniserConfig(carte, unite, instance) {
           !optionSermentOk(opt, instance) ||
           !technoArcaneOk(opt, unite, instance) ||
           !optionZoneMortalisOk(opt) ||
-          !optionBouclierAbordageOk(unite, instance);
+          (Boolean(opt.requiertBouclierAbordage) &&
+            !optionBouclierAbordageOk(unite, instance));
     }
     if (opt.type === "choix") {
       const select = carte.querySelector("#opt-" + instance.uid + "-" + opt.id);
