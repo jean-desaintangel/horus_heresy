@@ -16308,6 +16308,9 @@ const UNITES = [
           { nom: "Télépathie", cout: 10 },
         ],
       },
+      // Type Marcheur : ni Véhicule, ni Automate, ni Unique — donc
+      // éligible, en plus de sa Discipline Psychique.
+      ARCANE_DE_PROSPERO,
     ],
     legion: "XV",
   },
