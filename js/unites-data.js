@@ -1891,7 +1891,8 @@ function optionsFinBlinde({
    « Chaque Unité qui a le Trait Thousand Sons (sauf les Unités
    comprenant des Figurines de Type Véhicule ou Automate, ou de
    Sous-type Unique) peut être nantie d'un des cinq Arcanes » — ajoutée
-   à toutes les Unités génériques d'Infanterie (Legio Astartes) via
+   à toutes les Unités génériques d'Infanterie et aux Dreadnoughts (Type
+   Marcheur, distinct de Véhicule) (Legio Astartes) via
    `requiertLegion: "XV"` ci-dessous, en plus du Sorcier de Prospero et
    de la Cabale de Terminators Sekhmet qui l'avaient déjà (leur `legion:
    "XV"` rend `requiertLegion` redondant mais inoffensif pour ces deux-
@@ -16190,6 +16191,7 @@ const UNITES = [
         cout: 5,
         ajoute: "Lanceur Havoc",
       },
+      ARCANE_DE_PROSPERO,
     ],
   },
 
@@ -16454,6 +16456,7 @@ const UNITES = [
           { nom: "Projecteurs", cout: 5 },
         ],
       },
+      ARCANE_DE_PROSPERO,
     ],
   },
 
@@ -16527,6 +16530,7 @@ const UNITES = [
           { nom: "Lance-flammes lourd jumelé", cout: 0 },
         ],
       },
+      ARCANE_DE_PROSPERO,
     ],
   },
 
@@ -16656,6 +16660,7 @@ const UNITES = [
         cout: 20,
         ajoute: "Déchargeur à phosphex",
       },
+      ARCANE_DE_PROSPERO,
     ],
   },
 
@@ -16733,6 +16738,7 @@ const UNITES = [
           { nom: "Deux lacérateurs à particules lourds", cout: 10 },
         ],
       },
+      ARCANE_DE_PROSPERO,
     ],
   },
 
