@@ -660,12 +660,17 @@ const TYPES_DETACHEMENTS = [
       {
         nom: "Protocoles de Largage Orbital — Déploiement",
         texte:
-          "Le joueur déploie toujours son Armée en second, sans jet. 1) Les Modules de Largage Deathstorm sortent des Réserves un par un et sont placés comme par Frappe en Profondeur, avec un jet sur la Table de Largage Orbital modifié de +1 ; 2) chacun fait ses Attaques de Tir Deathstorm, puis les Tests de Pilonnage et de Panique requis sont faits comme en Phase de Tir ; 3) les autres Figurines ayant la Règle Spéciale Véhicule d'Assaut Orbital sont placées de la même manière, avec un jet sur la Table de Largage Orbital modifié de +1. Si les deux joueurs utilisent ces Protocoles, ils placent leurs Unités en alternance à chaque étape, puis effectuent un jet pour savoir qui joue le premier Tour de Bataille.",
+          "À l'étape de déploiement des Armées, si un seul joueur utilise ces Protocoles, il déploie toujours son Armée en second, sans jet. 1) Les Modules de Largage Deathstorm sortent des Réserves un par un et sont placés comme par Frappe en Profondeur, avec un jet sur la Table de Largage Orbital modifié de +1 ; 2) chacun fait ses Attaques de Tir Deathstorm, puis les Tests de Pilonnage et de Panique requis pour les Unités ennemies sont faits comme en Phase de Tir ; 3) les autres Figurines ayant la Règle Spéciale Véhicule d'Assaut Orbital sortent des Réserves une par une et sont placées de la même manière, avec un jet sur la Table de Largage Orbital modifié de +1 ; 4) une fois toutes ces Figurines placées, les Unités embarquées dans une Figurine présente sur le champ de bataille et ayant la Règle Spéciale Ouverture à l'Impact doivent débarquer immédiatement, au lieu d'attendre la Sous-phase habituelle. Une Charge peut être déclarée pour ces Unités dès le premier Tour du Joueur en Contrôle.",
+      },
+      {
+        nom: "Protocoles de Largage Orbital — Largages simultanés",
+        texte:
+          "Si les deux joueurs utilisent ces Protocoles, ils placent leurs Unités en alternance, une par une, à chacune des étapes du déploiement. Si l'un des joueurs a terminé, l'autre continue jusqu'à ce que toutes ses Unités soient placées. Les joueurs effectuent ensuite un jet pour déterminer qui joue le premier Tour de Bataille, puis la bataille se déroule normalement.",
       },
       {
         nom: "Protocoles de Largage Orbital — En cours de partie",
         texte:
-          "Le joueur choisit normalement les Affectations de Combat de ses Unités en Réserves Aériennes. Les Unités en Réserves n'entrent en jeu que par Frappe en Profondeur (restrictions habituelles), mais n'importe quel nombre d'entre elles peut tenter une Frappe en Profondeur au même tour. Après avoir placé la première Figurine de chacune, on jette sur la Table de Largage Orbital.",
+          "À chacun de ses Tours de Joueur, le joueur choisit normalement les Affectations de Combat de ses Unités en Réserves Aériennes. Les Unités en Réserves n'entrent en jeu que par Frappe en Profondeur (restrictions habituelles), mais n'importe quel nombre d'entre elles peut tenter une Frappe en Profondeur au même tour. Chaque fois qu'une de ces Unités doit être placée, on effectue pour elle un jet sur la Table de Largage Orbital après avoir placé sa première Figurine.",
       },
       {
         nom: "Table de Largage Orbital (D6)",

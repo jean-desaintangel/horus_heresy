@@ -761,7 +761,7 @@ const REGLES_DIVERSES = [
       "A Model with this Special Rule is not required to make its Volley Attacks as Snap Shots: it fires normally. In addition, after making Volley Attacks in Step 4 of the Charge Procedure, a Unit that includes any Model with this Special Rule is not required to make a Charge Roll in Step 5. If the Controlling Player chooses not to make a Charge Roll in that Step, the Charge ends immediately.",
   },
   {
-    nom: "Opens on Impact",
+    nom: "Impact Reactive Doors",
     texte:
       "The vehicle's doors are open from the moment it is deployed; any embarked unit must disembark immediately, and no one can embark afterwards.",
   },

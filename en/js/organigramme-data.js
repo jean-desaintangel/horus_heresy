@@ -660,12 +660,17 @@ const TYPES_DETACHEMENTS = [
       {
         nom: "Orbital Drop Protocols — Deployment",
         texte:
-          "The player always deploys their Army second, without a roll. 1) Deathstorm Drop Pods are removed from Reserves one at a time and set up as if using Deep Strike, with a roll on the Orbital Drop Table with a +1 Modifier; 2) each makes its Deathstorm Shooting Attacks, then any Pinning or Panic Checks required are made as if it were the Shooting Phase; 3) the other Models with the Orbital Assault Vehicle Special Rule are set up the same way, with a roll on the Orbital Drop Table with a +1 Modifier. If both players use these Protocols, they alternate setting up Units at each step, then roll off to determine who takes the first Battle Turn.",
+          "During the Deploy Armies Step, if only one player is using these Protocols, that player always deploys their Army second, without a roll. 1) Deathstorm Drop Pods are removed from Reserves one at a time and set up as if using Deep Strike, with a roll on the Orbital Drop Table with a +1 Modifier; 2) each makes its Deathstorm Shooting Attacks, then any Pinning or Panic Checks required for enemy Units are made as if it were the Shooting Phase; 3) the other Models with the Orbital Assault Vehicle Special Rule are removed from Reserves one at a time and set up the same way, with a roll on the Orbital Drop Table with a +1 Modifier; 4) once all such Models have been set up, any Units Embarked on a Model that is on the battlefield and has the Impact Reactive Doors Special Rule must Disembark immediately, rather than in the usual Sub-Phase. A Charge may be declared for these Units in the Controlling Player's first Turn.",
+      },
+      {
+        nom: "Orbital Drop Protocols — Simultaneous Orbital Drops",
+        texte:
+          "If both players use these Protocols, they alternate setting up Units one at a time during each of the deployment steps. If one player finishes first, the other continues until all of their Units have been set up. The players then roll off to determine who takes the first Battle Turn, and the battle proceeds as normal.",
       },
       {
         nom: "Orbital Drop Protocols — During the battle",
         texte:
-          "The player selects Combat Assignments as usual for Units in Aerial Reserves. Units in Reserves may only arrive using Deep Strike (usual restrictions), but any number of them may attempt a Deep Strike in the same turn. After placing the first Model of each, roll on the Orbital Drop Table.",
+          "During each of their Player Turns, the player selects Combat Assignments as usual for Units in Aerial Reserves. Units in Reserves may only arrive using Deep Strike (usual restrictions), but any number of them may attempt a Deep Strike in the same turn. Each time such a Unit would be set up, a roll on the Orbital Drop Table is made for it after placing its first Model.",
       },
       {
         nom: "Orbital Drop Table (D6)",

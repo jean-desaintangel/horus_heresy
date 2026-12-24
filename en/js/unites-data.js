@@ -11078,7 +11078,7 @@ const UNITES = [
           transport: "—",
         },
         regles: [
-          "Opens on Impact",
+          "Impact Reactive Doors",
           "Orbital Assault Vehicle",
           "Deluge of Death",
         ],
@@ -16902,7 +16902,7 @@ const UNITES = [
         regles: [
           "Light Transport",
           "Orbital Assault Vehicle",
-          "Opens on Impact",
+          "Impact Reactive Doors",
         ],
         type: "Vehicle (Transport)",
       },
@@ -17127,7 +17127,7 @@ const UNITES = [
         regles: [
           "Dreadnought Transport",
           "Orbital Assault Vehicle",
-          "Opens on Impact",
+          "Impact Reactive Doors",
         ],
         type: "Vehicle (Transport)",
       },
