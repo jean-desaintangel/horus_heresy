@@ -5032,6 +5032,20 @@ const AVANTAGES_PRINCIPAUX = [
     texte:
       "Reserved for a Loyalist Allegiance Unit selected to occupy a Prime Force Organisation Slot in an Army's Primary Detachment, only once per Army: adds three Support Battlefield Role Slots to the Detachment, which may only be occupied by a Unit from the Divisio Assassinorum Army List.",
   },
+  /* --- Cults Abominatio (« Legacies of the Age of Darkness : Cults
+     Abominatio ») : pendant Renégat d'Agent de Clade, une seule Case. --- */
+  {
+    id: "agent-de-culte",
+    nom: "Cult Operative",
+    renegat: true,
+    unParArmee: true,
+    principalUniquement: true,
+    ajouteCase: true,
+    rolesCaseAjoutee: ["Support"],
+    factionCaseAjoutee: "cults-abominatio",
+    texte:
+      "Reserved for a Traitor Allegiance Unit selected to occupy a Prime Force Organisation Slot in an Army's Primary Detachment, only once per Army: adds one Support Battlefield Role Slot to the Detachment, which may only be occupied by a Unit from the Cults Abominatio Army List.",
+  },
   /* --- Blackshields (« Legacies of the Age of Darkness : Legiones
      Astartes Blackshields »). --- */
   {

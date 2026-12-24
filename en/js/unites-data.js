@@ -18263,7 +18263,7 @@ const UNITES = [
         regles: [
           "Bulky (2)",
           "Slow and Purposeful",
-          "Negligence",
+          "Heedless",
           "Berserk Madmen",
           "Eternal Warrior (1)",
         ],
@@ -23360,7 +23360,7 @@ const UNITES = [
         ],
         regles: [
           "Fear (1)",
-          "Negligence",
+          "Heedless",
           "Bulky (4)",
           "Feel No Pain (5+)",
           "Fleet (2)",
@@ -34360,7 +34360,7 @@ const UNITES = [
           },
         ],
         regles: [
-          "Negligence",
+          "Heedless",
           "Bitter Duty",
           "Bulky (4)",
           "Expendable (2)",
@@ -42932,7 +42932,7 @@ const UNITES = [
         },
         regles: [
           "Artisan of Death",
-          "Negligence",
+          "Heedless",
           "Infiltrate (9)",
           "Move Through Cover",
           "Shrouded (5+)",
@@ -42977,7 +42977,7 @@ const UNITES = [
         regles: [
           "Polymorphine",
           "Confusion Reigns",
-          "Negligence",
+          "Heedless",
           "Infiltrate (6)",
           "Move Through Cover",
           "Shrouded (5+)",
@@ -43027,7 +43027,7 @@ const UNITES = [
           "Ex Oblivio",
           "Fear (1)",
           "Hatred (Psykers)",
-          "Negligence",
+          "Heedless",
           "Infiltrate (9)",
           "Move Through Cover",
           "Shrouded (5+)",
@@ -43075,7 +43075,7 @@ const UNITES = [
           "Reaping Blow (3)",
           "Eternal Warrior (1)",
           "Explodes (2+)",
-          "Negligence",
+          "Heedless",
           "Infiltrate (9)",
           "Move Through Cover",
           "Shrouded (5+)",
@@ -43121,7 +43121,7 @@ const UNITES = [
         regles: [
           "Infocyte",
           "Autotomic Servo-limbs",
-          "Negligence",
+          "Heedless",
           "Infiltrate (9)",
           "Move Through Cover",
           "Shrouded (5+)",
@@ -43166,7 +43166,7 @@ const UNITES = [
         },
         regles: [
           "Unnatural Conditioning",
-          "Negligence",
+          "Heedless",
           "Infiltrate (9)",
           "Move Through Cover",
           "Shrouded (5+)",
@@ -43210,12 +43210,66 @@ const UNITES = [
         },
         regles: [
           "Fatal Shot",
-          "Negligence",
+          "Heedless",
           "Infiltrate (9)",
           "Move Through Cover",
           "Shrouded (5+)",
         ],
         type: "Infantry (Light)",
+      },
+    ],
+    options: [],
+  },
+
+  /* ============================================================
+     CULTS ABOMINATIO (« Legacies of the Age of Darkness : Cults
+     Abominatio », Version 1.0, `faction: "cults-abominatio"`). Même
+     principe que la Divisio Assassinorum ci-dessus, côté Renégat : un
+     Détachement ne peut jamais être de cette Faction (absente de
+     FACTIONS, js/organigramme.js), accessible uniquement via
+     l'Avantage Principal Agent de Culte (js/organigramme-data.js).
+     ============================================================ */
+  /* --- Abomination Infernus · Appui · 120 pts de base · Faction cults-abominatio --- */
+  {
+    id: "abomination-infernus",
+    nom: "Infernus Abomination",
+    faction: "cults-abominatio",
+    categorie: "Support",
+    cout: 120,
+    composition: "1 Infernus Abomination",
+    notes:
+      "In the latter years of the Horus Heresy, isolated reports told of an apparition that haunted the fields of battle – a being of sheer terror. Blacker than the deepest void but with a form that shifted and rebuilt as it prowled, this new horror would spawn armaments of nightmarish aspect to tear its victims apart in a tailored agony. Such a being – a weapon given animus – was originally suspected to have been a product of the clandestine temples of the Divisio Assassinorum, but even investigation at the highest level of access priority yielded no information of a clade of killers of this form.",
+    traits: ["Traitor", "Cults Abominatio"],
+    equipement: ["Boneshard spitter", "Transmutative claw"],
+    variantes: [
+      {
+        nom: "Infernus Abomination",
+        cout: 0,
+        profil: {
+          M: 8,
+          CC: 5,
+          CT: 5,
+          F: 5,
+          E: 5,
+          PV: 3,
+          I: 4,
+          A: 3,
+          Cd: 10,
+          Sf: 10,
+          Vo: 8,
+          Int: 6,
+          Sv: "4+",
+          Inv: "4+",
+        },
+        regles: [
+          "Infiltrate (9)",
+          "Heedless",
+          "Move Through Cover",
+          "Shrouded (4+)",
+          "Fear (1)",
+          "Osmeotic Regeneration",
+        ],
+        type: "Infantry (Champion, Light)",
       },
     ],
     options: [],

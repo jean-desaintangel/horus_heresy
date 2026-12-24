@@ -3813,6 +3813,19 @@ const ARMES_TIR = [
       },
     ],
   },
+  /* --- Arsenal des Cults Abominatio (« Legacies of the Age of
+     Darkness : Cults Abominatio »). --- */
+  {
+    titre: "Armes des Cults Abominatio",
+    armes: [
+      {
+        nom: "Cracheur d'éclats d'os",
+        stats: ["12", "3", "3", "4", "1"],
+        regles: "Empoisonnée (2+)",
+        traits: "-",
+      },
+    ],
+  },
   /* --- Arsenal des Démons de la Tempête de la Ruine (« Legacies of the
      Age of Darkness : Daemons of the Ruinstorm »). --- */
   /* --- Armes des Démons de la Tempête de la Ruine — 4 entrées --- */
@@ -5978,6 +5991,19 @@ const ARMES_MELEE = [
         stats: ["I", "A", "F", "3", "1"],
         regles: "Brèche (6+)",
         traits: "Énergétique",
+      },
+    ],
+  },
+  /* --- Arsenal des Cults Abominatio (« Legacies of the Age of
+     Darkness : Cults Abominatio »). --- */
+  {
+    titre: "Armes des Cults Abominatio",
+    armes: [
+      {
+        nom: "Griffe transmutative",
+        stats: ["I", "A", "+2", "4", "2"],
+        regles: "Brèche (5+), Transmutation",
+        traits: "-",
       },
     ],
   },

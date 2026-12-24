@@ -3813,6 +3813,19 @@ const ARMES_TIR = [
       },
     ],
   },
+  /* --- Arsenal des Cults Abominatio (« Legacies of the Age of
+     Darkness : Cults Abominatio »). --- */
+  {
+    titre: "Cults Abominatio Weapons",
+    armes: [
+      {
+        nom: "Boneshard spitter",
+        stats: ["12", "3", "3", "4", "1"],
+        regles: "Poisoned (2+)",
+        traits: "-",
+      },
+    ],
+  },
   /* --- Arsenal des Démons de la Tempête de la Ruine (« Legacies of the
      Age of Darkness : Daemons of the Ruinstorm »). --- */
   /* --- Armes des Démons de la Tempête de la Ruine — 4 entrées --- */
@@ -5978,6 +5991,19 @@ const ARMES_MELEE = [
         stats: ["I", "A", "S", "3", "1"],
         regles: "Breaching (6+)",
         traits: "Power",
+      },
+    ],
+  },
+  /* --- Arsenal des Cults Abominatio (« Legacies of the Age of
+     Darkness : Cults Abominatio »). --- */
+  {
+    titre: "Cults Abominatio Weapons",
+    armes: [
+      {
+        nom: "Transmutative claw",
+        stats: ["I", "A", "+2", "4", "2"],
+        regles: "Breaching (5+), Transmutation",
+        traits: "-",
       },
     ],
   },

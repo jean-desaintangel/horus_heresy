@@ -5032,6 +5032,20 @@ const AVANTAGES_PRINCIPAUX = [
     texte:
       "Réservé à une Unité d'Allégeance Loyaliste sélectionnée pour occuper une Case Principale d'Organigramme de Force dans le Détachement Principal d'une Armée, une seule fois par Armée : ajoute trois Cases de Rôle Tactique Appui au Détachement, qui ne peuvent être occupées que par une Unité de la Liste d'Armée de la Divisio Assassinorum.",
   },
+  /* --- Cults Abominatio (« Legacies of the Age of Darkness : Cults
+     Abominatio ») : pendant Renégat d'Agent de Clade, une seule Case. --- */
+  {
+    id: "agent-de-culte",
+    nom: "Agent de Culte",
+    renegat: true,
+    unParArmee: true,
+    principalUniquement: true,
+    ajouteCase: true,
+    rolesCaseAjoutee: ["Appui"],
+    factionCaseAjoutee: "cults-abominatio",
+    texte:
+      "Réservé à une Unité d'Allégeance Renégate sélectionnée pour occuper une Case Principale d'Organigramme de Force dans le Détachement Principal d'une Armée, une seule fois par Armée : ajoute une Case de Rôle Tactique Appui au Détachement, qui ne peut être occupée que par une Unité de la Liste d'Armée des Cults Abominatio.",
+  },
   /* --- Blackshields (« Legacies of the Age of Darkness : Legiones
      Astartes Blackshields »). --- */
   {

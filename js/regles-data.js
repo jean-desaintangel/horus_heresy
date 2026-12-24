@@ -244,6 +244,12 @@ const REGLES_ARMES = [
     texte:
       "Quand on fait un Jet de Blessure pour une Attaque ayant cette Règle Spéciale, si le résultat est supérieur ou égal à la Valeur de X attachée à cette variante de la Règle Spéciale (sans tenir compte des modificateurs), les Blessures ainsi infligées ignorent la Règle Spéciale Guerrier Éternel (X) de la Figurine Cible.",
   },
+  /* --- Arsenal des Cults Abominatio (Abomination Infernus). --- */
+  {
+    nom: "Transmutation",
+    texte:
+      "À l'Étape 2 de la Sous-phase de Combat ou à l'Étape de Concentration d'un Défi, quand le Joueur en Contrôle déclare qu'une Arme ayant cette Règle Spéciale sera utilisée, il peut choisir de fixer l'Initiative en Combat de la Figurine qui Attaquera avec cette Arme à la plus haute Caractéristique d'Initiative de Base parmi les Figurines ennemies qui participent au même Combat, jusqu'à la fin de la Phase en cours.",
+  },
   /* --- Arsenal des Thousand Sons (Bâton sorcier de Prospero, livre
      d'armée p. 230). --- */
   {
@@ -3040,6 +3046,12 @@ const REGLES_DIVERSES = [
     nom: "Le Venem",
     texte:
       "Une Figurine blessée par une Arme ayant cette Règle Spéciale doit réussir un Jet d'Endurance à la fin de chaque Tour de Bataille suivant, sous peine de subir une nouvelle Blessure. On ne peut tenter aucun Jet de Sauvegarde ni de Mitigation de Dégâts contre une Blessure ainsi subie. Une Figurine dont la Caractéristique de Points de Vie est réduite à 0 à cause de cette Règle Spéciale est retirée comme Perte, y compris si elle est Embarquée à bord d'une autre Figurine ou si elle se trouve en Réserves.",
+  },
+  /* --- Cults Abominatio (Abomination Infernus). --- */
+  {
+    nom: "Régénération Osméotique",
+    texte:
+      "Posture disponible tant qu'une Figurine ayant cette Règle Spéciale est Engagée en Défi : quand elle est choisie, le Joueur en Contrôle de cette Figurine ne peut appliquer aucun modificateur positif au Jet de Concentration. Cependant, si cette Figurine n'est pas réduite à 0 Point de Vie à l'Étape 4 de l'Étape de Frappe et que la Figurine adverse a subi au moins 1 Blessure, elle augmente de +1 sa Caractéristique de Points de Vie, jusqu'à concurrence de sa Caractéristique de Points de Vie de Base, avant que les joueurs reprennent l'Étape 2 de la procédure de Défi ou qu'ils passent à l'Étape de Gloire. Aucun Point de Vie regagné en vertu de cette Règle Spéciale n'affecte le nombre de Blessures infligées par l'Adversaire pour la Résolution de Combat.",
   },
   {
     nom: "Tir Fatal",

@@ -6381,6 +6381,7 @@ function initialiserChoixUnite() {
     "legio-custodes": "Legio Custodes",
     "anathema-psykana": "Anathema Psykana",
     "divisio-assassinorum": "Divisio Assassinorum",
+    "cults-abominatio": "Cults Abominatio",
     "daemons-ruinstorm": "Démons de la Tempête de la Ruine",
   };
 

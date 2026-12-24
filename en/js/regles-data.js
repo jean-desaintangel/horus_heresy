@@ -244,6 +244,12 @@ const REGLES_ARMES = [
     texte:
       "When making a Wound Test for an Attack with this Special Rule, if the result is equal to or greater than the value of X attached to this variant of the Special Rule (ignoring modifiers), the Wounds inflicted ignore the Target Model's Eternal Warrior (X) Special Rule.",
   },
+  /* --- Arsenal des Cults Abominatio (Abomination Infernus). --- */
+  {
+    nom: "Transmutation",
+    texte:
+      "During Step 2 of the Fight Sub-Phase or the Focus Step of a Challenge, when the Controlling Player declares that a Weapon with this Special Rule will be used, they may choose to set the Combat Initiative of the Model that will Attack with this Weapon to match the highest Base Initiative Characteristic of any enemy Model that is part of the same Combat, until the end of the current Phase.",
+  },
   /* --- Arsenal des Thousand Sons (Bâton sorcier de Prospero, livre
      d'armée p. 230). --- */
   {
@@ -741,7 +747,7 @@ const REGLES_DIVERSES = [
       "Sets the difficulty of Recovery Tests (the number to reach) for this unit, without granting any by itself.",
   },
   {
-    nom: "Negligence",
+    nom: "Heedless",
     texte: "The unit can never control or contest an Objective.",
   },
   {
@@ -2120,7 +2126,7 @@ const REGLES_DIVERSES = [
   {
     nom: "Fog of War",
     texte:
-      "Advanced Reaction of the Nostraman Damnatii Legiones Auxilia Designation (VIII Legion, Night Lords). The Reactive Player may declare it in the Morale Sub-Phase of the Shooting Phase, when a Unit under their control composed only of Models with the Infantry Type that have the Solar Auxilia Trait would gain the Routed Status after a failed Leadership Check (cost: 1 Reaction Allotment): the Unit does not gain that Status, but immediately gains the Negligence and Impact (A) Special Rules for the rest of the Battle, and loses any version of Line (X) as well as any Infantry Tercio/Veteranis/Artillery Tercio Traits it has.",
+      "Advanced Reaction of the Nostraman Damnatii Legiones Auxilia Designation (VIII Legion, Night Lords). The Reactive Player may declare it in the Morale Sub-Phase of the Shooting Phase, when a Unit under their control composed only of Models with the Infantry Type that have the Solar Auxilia Trait would gain the Routed Status after a failed Leadership Check (cost: 1 Reaction Allotment): the Unit does not gain that Status, but immediately gains the Heedless and Impact (A) Special Rules for the rest of the Battle, and loses any version of Line (X) as well as any Infantry Tercio/Veteranis/Artillery Tercio Traits it has.",
   },
   {
     nom: "Counter-assault",
@@ -3040,6 +3046,12 @@ const REGLES_DIVERSES = [
     nom: "The Venem",
     texte:
       "A Model wounded by a Weapon with this Special Rule must pass a Toughness Check at the end of each subsequent Battle Turn or suffer a further Wound. No Saving Throw or Damage Mitigation Roll may be attempted against a Wound suffered in this way. A Model whose Wounds Characteristic is reduced to 0 because of this Special Rule is Removed as a Casualty, even if it is Embarked on another Model or in Reserves.",
+  },
+  /* --- Cults Abominatio (Abomination Infernus). --- */
+  {
+    nom: "Osmeotic Regeneration",
+    texte:
+      "A Gambit available while a Model with this Special Rule is Engaged in a Challenge: when it is selected, this Model's Controlling Player may not apply any positive modifiers to the Focus Roll. However, if this Model is not reduced to 0 Wounds in Step 4 of the Strike Step, and the opposing Model suffered at least 1 Wound, this Model increases its Wounds Characteristic by +1, to a maximum of its Base Wounds Characteristic, before players return to Step 2 of the Challenge procedure or move on to the Glory Step. Any Wounds regained due to this Special Rule do not alter the number of Wounds inflicted by the Opponent for the purposes of Combat Resolution.",
   },
   {
     nom: "Fatal Shot",

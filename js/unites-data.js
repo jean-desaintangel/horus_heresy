@@ -43222,6 +43222,60 @@ const UNITES = [
   },
 
   /* ============================================================
+     CULTS ABOMINATIO (« Legacies of the Age of Darkness : Cults
+     Abominatio », Version 1.0, `faction: "cults-abominatio"`). Même
+     principe que la Divisio Assassinorum ci-dessus, côté Renégat : un
+     Détachement ne peut jamais être de cette Faction (absente de
+     FACTIONS, js/organigramme.js), accessible uniquement via
+     l'Avantage Principal Agent de Culte (js/organigramme-data.js).
+     ============================================================ */
+  /* --- Abomination Infernus · Appui · 120 pts de base · Faction cults-abominatio --- */
+  {
+    id: "abomination-infernus",
+    nom: "Abomination Infernus",
+    faction: "cults-abominatio",
+    categorie: "Appui",
+    cout: 120,
+    composition: "1 Abomination Infernus",
+    notes:
+      "Dans les dernières années de l'Hérésie d'Horus, des rapports isolés firent état d'une apparition qui hantait les champs de bataille, un être de pure terreur. Plus noire que le vide le plus profond, mais dotée d'une forme qui se modifiait et se reconstruisait tandis qu'elle rôdait, cette nouvelle horreur engendrait des armes d'aspect cauchemardesque pour déchiqueter ses victimes dans une agonie sur mesure. On soupçonna d'abord un tel être, une arme douée de vie, d'être issu des temples clandestins de la Divisio Assassinorum, mais même une enquête menée au plus haut niveau d'accréditation ne révéla rien sur un clade de tueurs de cette forme.",
+    traits: ["Renégat", "Cults Abominatio"],
+    equipement: ["Cracheur d'éclats d'os", "Griffe transmutative"],
+    variantes: [
+      {
+        nom: "Abomination Infernus",
+        cout: 0,
+        profil: {
+          M: 8,
+          CC: 5,
+          CT: 5,
+          F: 5,
+          E: 5,
+          PV: 3,
+          I: 4,
+          A: 3,
+          Cd: 10,
+          Sf: 10,
+          Vo: 8,
+          Int: 6,
+          Sv: "4+",
+          Inv: "4+",
+        },
+        regles: [
+          "Infiltration (9)",
+          "Négligence",
+          "Mouvement à Couvert",
+          "Dissimulation (4+)",
+          "Peur (1)",
+          "Régénération Osméotique",
+        ],
+        type: "Infanterie (Champion, Léger)",
+      },
+    ],
+    options: [],
+  },
+
+  /* ============================================================
      DÉMONS DE LA TEMPÊTE DE LA RUINE
      « Legacies of the Age of Darkness : Daemons of the Ruinstorm »
      (Third Edition, Version 1.0) — Faction complète (faction:
